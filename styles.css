@@ -1,3 +1,18 @@
-.card {
-    max-width: 500px;
+:root {
+    bg: green;
 }
+
+.card {
+    background: red;
+    color: black;
+    .fg-2{
+    color: yellow;
+}}
+
+@media (min-width: 400px){
+    #projects {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(1, minmax(100px, auto));
+        gap: 1em
+    }}
