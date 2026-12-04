@@ -1,25 +1,22 @@
 :root {
     background-color: red;
-    color: yellow;
+    color: black;
     --bs-black: red;
     --bs-white: none;
     --bs-border-color: yellow;
 }
 
-.body {
-    background-color: green;
-}
+#projects {
+        display: grid;
+        background-color: white;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, minmax(100px, auto));
+        gap: 1em
+    }
 
 .card {
     background: red;
-    color: black;
+    color: yellow;
     .fg-2{
     color: yellow;
 }}
-
-.projects {
-    display: grid;
-    grid-template-columns: repeat(1, 1fr);
-    grid-template-rows: repeat(3, minmax(100px, auto));
-    gap: 1em
-}
